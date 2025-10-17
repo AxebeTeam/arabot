@@ -1,0 +1,39 @@
+{
+  "bot": {
+    "name": "كرز",
+    "version": "1.0.0",
+    "prefix": "!",
+    "color": "#FF6B6B",
+    "owner": "1372705226381066391",
+    "support_server": "https://discord.gg/your-server"
+  },
+  "database": {
+    "mongodb_uri": "mongodb://localhost:27017/karaz-bot"
+  },
+  "features": {
+    "welcome_system": true,
+    "moderation": true,
+    "economy": true,
+    "anti_spam": true,
+    "anti_raid": true,
+    "music": false,
+    "leveling": true,
+    "custom_commands": true
+  },
+  "limits": {
+    "max_warns": 3,
+    "spam_threshold": 5,
+    "raid_threshold": 10,
+    "cooldown": 3000
+  },
+  "emojis": {
+    "success": "✅",
+    "error": "❌",
+    "warning": "⚠️",
+    "loading": "⏳",
+    "money": "💰",
+    "crown": "👑",
+    "shield": "🛡️",
+    "hammer": "🔨"
+  }
+}
